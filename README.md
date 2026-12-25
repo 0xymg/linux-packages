@@ -3,7 +3,7 @@
 [NotepadRR](https://github.com/0xymg/notepadrr) is a text and source code editor with the tabs, menus and tools of Notepad++. This repository offers it to `apt`, `dnf` and `zypper`, on x86_64 and arm64 systems with glibc 2.35 or later.
 
 > [!NOTE]
-> The first packages come with the next release of NotepadRR. The commands below work from then on.
+> The packages are not here yet. Until they are, get them from the [release](https://github.com/0xymg/notepadrr/releases). The commands below work from then on.
 
 ## Debian and Ubuntu
 
