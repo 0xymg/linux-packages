@@ -17,12 +17,16 @@ sudo curl -fsSLo /etc/yum.repos.d/notepadrr.repo https://0xymg.github.io/linux-p
 sudo dnf install notepadrr
 ```
 
+`dnf` looks at a repository again after two days. `sudo dnf upgrade --refresh` looks at once.
+
 ## openSUSE
 
 ```sh
 sudo zypper addrepo https://0xymg.github.io/linux-packages/notepadrr.repo
 sudo zypper install notepadrr
 ```
+
+If you added the repository before 1.0.0-rc.4, run `sudo zypper modifyrepo --refresh notepadrr` once. zypper then looks for new versions by itself.
 
 New versions come with the updates of your system.
 
