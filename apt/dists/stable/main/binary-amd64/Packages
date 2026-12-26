@@ -1,0 +1,22 @@
+Package: notepadrr
+Architecture: amd64
+Version: 1.0.0-85
+Priority: optional
+Section: editors
+Maintainer: NotepadRR <0xymg@users.noreply.github.com>
+Installed-Size: 95668
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), fonts-dejavu-core | fonts-noto-mono | fonts-liberation
+Recommends: libvulkan1, mesa-vulkan-drivers, xdg-desktop-portal, xdg-utils, curl | wget
+Suggests: cups-client
+Filename: pool/notepadrr_1.0.0-85_amd64.deb
+Size: 18169740
+MD5sum: a236abd19cfa678ed8eba22af7434d40
+SHA1: e735c4a54dff0c88aada5544e534906e84e7f1db
+SHA256: 28e493bbcc724088ecca9c4a73b65da956d172ec88e62ee3d059be23807a9a0d
+SHA512: 62ddfe110253d57bd21613d6700fe589a68791395daaeef264fd4964144326a6684d4effb566ee703a34ce6ec1d001a6a37f33db6c5fa976c030a659c0df8461
+Homepage: https://github.com/0xymg/notepadrr
+Description: text editor with the tabs, menus and tools of Notepad++
+ NotepadRR is a graphical editor for text files and source code. It has syntax
+ highlighting for more than 170 languages, find and replace across folders,
+ split views, macros and sessions, and it remembers unsaved text.
+
