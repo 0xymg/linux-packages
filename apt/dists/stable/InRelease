@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 06:57:15 +0000
+Label: NotepadRR
+Origin: NotepadRR
+Suite: stable
+MD5Sum:
+ eb590de5f4f09128e30b13568a32aa71             1150 main/binary-amd64/Packages
+ a2eb88ad3128409df197d4ef5c00bed3              741 main/binary-amd64/Packages.gz
+ e982b7b96d47d2ed32b329d3d32e8e63             1150 main/binary-arm64/Packages
+ e779f2530b2ca4689119a63735172f42              748 main/binary-arm64/Packages.gz
+SHA1:
+ e7e14946673fcd528de328349b3c26fb2108504e             1150 main/binary-amd64/Packages
+ 0418d9f34372c6741e8b6097576ba9596367dc3f              741 main/binary-amd64/Packages.gz
+ 5f29b9343bcc8c6c654fb8a5066953890dcc20f4             1150 main/binary-arm64/Packages
+ 19391839cd7390e89c148bd65095d1eae8327d35              748 main/binary-arm64/Packages.gz
+SHA256:
+ c607d4896fb262c4d3c9009b082170270e908a5fac6dcadd3107d72c14d16bc9             1150 main/binary-amd64/Packages
+ bb6032f8f98a8b03d5d14a53c6ad2ac9f7439d8a99b9907e7d5096058497c0f6              741 main/binary-amd64/Packages.gz
+ 9a6eea60e2c423dd4b7ed0520021fad900c21cad352a22adf7f924eafe534311             1150 main/binary-arm64/Packages
+ 379ee79b998a718ded7c3b46a4d9583c1a04bab9d7576e1ca40cc98774e6228a              748 main/binary-arm64/Packages.gz
+SHA512:
+ c30a78140f5c191e937b072ebcaaa01c09b7550455afe0050d4da00fe2aed4175b75ecefb2cbad72caabd90f38fe2b9d38deed90f91179807cb6fa1d826efee7             1150 main/binary-amd64/Packages
+ d6b8cb617178fffab9f1e06147897989b8001669446b3475e52b128fe6cdf22722954dce3595aba9e62076de3db79ee249b654f0f4fcd607ea82ee50a94c9947              741 main/binary-amd64/Packages.gz
+ e828e3200aef97d711d0e7aba1fdca3b06d234068a1566006809af6c1cc97307765a67fb9e26fda6cd14701d68afb9992c699848fbb24646002af345dee84ecb             1150 main/binary-arm64/Packages
+ 6bf8af221b325d6c74482baebae5683c725003f167949c58977d59e33203b6e7eb7452395597b0fabe528a464317b9309057ff4d7874431ea7d8c9b280606451              748 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEOEOTpx7+T8p26/xOsjmSXnjYpUsFAmsyCEsACgkQsjmSXnjY
+pUux6g/9Gt3Ex481OecoAmfJ17lGCHRlg3Gn74b/CYD0cuJ09roFBgDEyk/eTWak
+GybDpbmMBSP0RGMIFlStdoCUAOMCbQq78E2eDOUtWaov55HMFk4ICQy2QhJTN0T/
+hRoXgxQFiVSIhE+L4YFLrjK/vOaHrqjiEjPF55C9j/CQN0GM4h/9ZHFYFZO5K0RL
+FsF6rQnDDBt7SqfbUyuvRGk0WdAAUFhm0OF0lrn6OV1Kdum1duA27KImVKjJI9jo
+tsobJHy8vwFqlyxDGZNlCpndKtx0gnpKknYhmnoNXXKlgByy1wlcSbpINndO2Uzd
+hazvqLW2EMfF2Rci21cxyTWjmeXt9T/Eu0g8v/WPfnjgVonvgOs71xStckDNm8z+
+dq/f48R88heZuzrGvh1Uxvb4pFA/H6st1TuZdz+NZeHz02LlhVRH+kFoD4gSc4vj
+Y6JhYbcXPGNYzD7XmpQ6PZv/W0U3G+ENoC4KLJPGwlYzPk/rmHKM1rhBn+ADxOZP
+OXTGTnO6OuQF4ro3kc17++0eNZEaVpmUp6brrUE3IQD+SCUtCVFTy+nKOiozlE1j
+CdWu3LTKHemktTSEW6PBdlEiLtpZnzU2WWIWWgoN0F5gEN1UkkriaCwxLmUyzids
+A6pxRa+E0wr8diQ8urCV5bvf1qB5bGNlae3TrFQA+WsRNgg2HDc=
+=KXiV
+-----END PGP SIGNATURE-----
